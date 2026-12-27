@@ -7,11 +7,11 @@ import nltk
 from nltk.sentiment.vader import SentimentIntensityAnalyzer
 import re
 
-consumerKey = "MODo4mbISF1ousAIkk4oWxut6"
-consumerSecret = "HHDf2q5MMVWYMXcDuN0m31VoKKMSlMnC48PX2sPeV3hkixdOmB"
+consumerKey = ""
+consumerSecret = ""
 
-accessToken = "255744934-AD3JLr0Uul6ok4EnVLVjpBnyEffAOdI1da2O6DZR"
-accessSecret = "8o9PUwrJRORoOabEgrrQ8tBaiH7W9npzVvy3ZRfwKdNx7"
+accessToken = ""
+accessSecret = ""
 
 auth = tweepy.OAuthHandler(consumerKey, consumerSecret)
 auth.set_access_token(accessToken, accessSecret)
